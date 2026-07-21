@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="shortcut icon" href="naruto.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/dfab3dbc05.js" crossorigin="anonymous"></script>
+    <title>Naruto Mania</title>
+</head>
+<body>
+
+<div class="card-inscricao">
+    <h1>Inscrição Ninja</h1>
+    <p class="frase-efeito">"Não desista dos seus sonhos e supere seus limites!"</p>
+    
+    <form action="#" method="POST" onsubmit="alert('Inscrição enviada! To certo!'); return false;">
+        <div class="campo-formulario">
+            <label for="nome">Nome /  Ninja</label>
+            <input type="text" id="nome" placeholder="Ex: Milene Uzumaki" required>
+        </div>
+
+        <div class="campo-formulario">
+            <label for="email">E-mail de Contato</label>
+            <input type="email" id="email" placeholder="seu-email@ninja.com" required>
+        </div>
+
+        <div class="campo-formulario">
+            <label for="vila">Escolha sua Vila</label>
+            <select id="vila" required>
+                <option value="" disabled selected>Selecione uma vila...</option>
+                <option value="folha">Vila Oculta da Folha</option>
+                <option value="areia">Vila Oculta da Areia</option>
+                <option value="nevoa">Vila Oculta da Névoa</option>
+                <option value="nuvem">Vila Oculta da Nuvem</option>
+                <option value="pedra">Vila Oculta da Pedra</option>
+            </select>
+        </div>
+
+        <div class="campo-formulario">
+            <label for="motivacao">Qual é o seu jeito Ninja?</label>
+            <textarea id="motivacao" rows="4" placeholder="Conte o que te faz nunca desistir..." required></textarea>
+        </div>
+
+        <button type="submit">Tornar-se Membro</button>
+    </form>
+
+</div>
+
+<img src ="naruto-5777376_1280.png" alt="naruto">
+
+</body>
+</html>
+
+     <button onclick="irParaInicio()" class="botao-voltar">
+    <i class="fa-solid fa-house"></i> Voltar para o Início</button>
+    <script src="pagina1.js"></script>
+</body>
+</html>
